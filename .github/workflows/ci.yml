@@ -6,11 +6,11 @@ on:
       - main
     paths:
       - "Formula/**"
-      - ".github/workflows/**"
+      - ".github/workflows/ci.yml"
   pull_request:
     paths:
       - "Formula/**"
-      - ".github/workflows/**"
+      - ".github/workflows/ci.yml"
   workflow_dispatch:
 
 permissions:
