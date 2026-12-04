@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "Formula/**"
+      - ".github/workflows/**"
+  pull_request:
+    paths:
+      - "Formula/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify formulae
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Homebrew
+        id: set-up-homebrew
+        uses: Homebrew/actions/setup-homebrew@main
+
+      - name: Check tap syntax and style
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+        run: |
+          TAP="${{ steps.set-up-homebrew.outputs.tap-name }}"
+          brew readall --aliases --os=all --arch=all "${TAP}"
+          brew style Formula
+
+      - name: Install and test ytw from source
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+          HOMEBREW_NO_INSTALL_CLEANUP: "1"
+        run: |
+          TAP="${{ steps.set-up-homebrew.outputs.tap-name }}"
+          brew install --build-from-source --verbose "${TAP}/ytw"
+          brew test "${TAP}/ytw"
