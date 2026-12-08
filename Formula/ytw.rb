@@ -3,8 +3,8 @@ class Ytw < Formula
 
   desc "Wrapper for yt-dlp with recursive deduplication, JSON output, and tmux queue"
   homepage "https://github.com/BarcoMasile/ytw"
-  url "https://files.pythonhosted.org/packages/42/a9/92106e3625d98d1b19a4f06665d7e27f3dcf755f1fda041d9c21b94984bc/ytw-0.1.0.tar.gz"
-  sha256 "7cdb92be1e40c5c8df60049a002a19f3704927d2099bb2f3c5e426b9999ae666"
+  url "https://files.pythonhosted.org/packages/99/74/8e91f6cc10a4d1bb718942168948b4e17afe798c01d76bbad1213cf90e6a/ytw-0.2.0.tar.gz"
+  sha256 "3a81aa11b141031acf1da4734759b66179bf55129052844970a66340dee6b85b"
   license "MIT"
   head "https://github.com/BarcoMasile/ytw.git", branch: "main"
 
