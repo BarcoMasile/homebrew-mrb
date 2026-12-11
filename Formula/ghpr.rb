@@ -3,8 +3,8 @@ class Ghpr < Formula
 
   desc "Interactive GitHub PR reviewer CLI launching AI agent sessions in tmux"
   homepage "https://github.com/BarcoMasile/ghpr"
-  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "67cb00f5d2627ecb67eaebc99f50f84de0f3e0e6a7029908741675905da9912b"
+  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "88f645d6b1c77d2f8f797c0be57eb66aefaf52319df78598b47a80a6290c02e7"
   license "MIT"
   head "https://github.com/BarcoMasile/ghpr.git", branch: "main"
 
