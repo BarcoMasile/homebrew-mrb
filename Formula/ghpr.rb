@@ -1,10 +1,10 @@
 class Ghpr < Formula
   include Language::Python::Virtualenv
 
-  desc "Interactive GitHub PR reviewer CLI launching omp sessions in tmux"
+  desc "Interactive GitHub PR reviewer CLI launching AI agent sessions in tmux"
   homepage "https://github.com/BarcoMasile/ghpr"
-  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "1ad3eac3705ed22c6da8ad9bda2e72587263139040f611624ccce95c83ceea85"
+  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "67cb00f5d2627ecb67eaebc99f50f84de0f3e0e6a7029908741675905da9912b"
   license "MIT"
   head "https://github.com/BarcoMasile/ghpr.git", branch: "main"
 
