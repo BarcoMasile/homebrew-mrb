@@ -3,8 +3,8 @@ class Ghpr < Formula
 
   desc "Interactive GitHub PR reviewer CLI launching omp sessions in tmux"
   homepage "https://github.com/BarcoMasile/ghpr"
-  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "e4b50562431d534a33cd1ec93145680b312e15ed577df5b291ca559a3371c6d4"
+  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "1ad3eac3705ed22c6da8ad9bda2e72587263139040f611624ccce95c83ceea85"
   license "MIT"
   head "https://github.com/BarcoMasile/ghpr.git", branch: "main"
 
