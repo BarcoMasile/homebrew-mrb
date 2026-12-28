@@ -51,6 +51,7 @@ brew trust --formula BarcoMasile/mrb/<formula>
 | ---------- | ------- | ----------- |
 | [ytw](https://github.com/BarcoMasile/ytw) | [formula](Formula/ytw.rb) | Wrapper for `yt-dlp` with recursive deduplication, JSON output, and a persistent `tmux` download queue |
 | [ghpr](https://github.com/BarcoMasile/ghpr) | [formula](Formula/ghpr.rb) | Interactive GitHub PR reviewer CLI launching `omp` sessions in `tmux` |
+| [comicsorter](https://github.com/BarcoMasile/comicsorter) | [formula](Formula/comicsorter.rb) | CLI to sort weekly comics, track series, inject `ComicInfo.xml`, and serve OPDS 1.2 (private repo for now) |
 
 ## Documentation
 
