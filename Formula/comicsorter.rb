@@ -3,8 +3,8 @@ class Comicsorter < Formula
 
   desc "CLI to sort weekly comics, track series, inject ComicInfo.xml, and serve OPDS"
   homepage "https://github.com/BarcoMasile/comicsorter"
-  url "https://github.com/BarcoMasile/comicsorter/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "50e85c40ebfe485e4eab10eec2fe5ee4a760f83041dfc727667c665858365560"
+  url "https://github.com/BarcoMasile/comicsorter/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "98f85135c2812a5fa149e8b159e7c021566a7ed83bf077c719b6fc928bb10f35"
   head "https://github.com/BarcoMasile/comicsorter.git", branch: "main"
 
   depends_on "python@3.12"
@@ -48,6 +48,7 @@ class Comicsorter < Formula
       Optional tools:
         - aria2c (for `comicsorter download`): brew install aria2
         - unrar (for .cbr cover extraction and .cbr -> .cbz conversion)
+        - caddy and avahi-publish (for `comicsorter serve --caddy`)
     EOS
   end
 
