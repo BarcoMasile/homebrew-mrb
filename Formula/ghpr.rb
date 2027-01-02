@@ -3,8 +3,8 @@ class Ghpr < Formula
 
   desc "Interactive GitHub PR reviewer CLI launching AI agent sessions in tmux"
   homepage "https://github.com/BarcoMasile/ghpr"
-  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "88f645d6b1c77d2f8f797c0be57eb66aefaf52319df78598b47a80a6290c02e7"
+  url "https://github.com/BarcoMasile/ghpr/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "13b716c1f66dfeb317aff28a44f82c9814222718510d5c7c1c2366a5f0394070"
   license "MIT"
   head "https://github.com/BarcoMasile/ghpr.git", branch: "main"
 
@@ -27,7 +27,7 @@ class Ghpr < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a4662a5abf646d95a02/idna-3.22.tar.gz"
     sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
